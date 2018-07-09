@@ -1,3 +1,4 @@
+#Documentation
 
 ### How to
  - install and start Styrit Music
