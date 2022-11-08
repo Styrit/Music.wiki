@@ -1,10 +1,9 @@
-1. Download the latest Styrit Music zip file from the [download page](https://github.com/Styrit/Music/releases)
-2. Extract the zip file
-3. Execute `styrit-music.exe`
-4. You should see a black window with some info and a system tray icon at the bottom right (Windows)
+1. Download the latest Styrit Music setup file from the [download page](https://github.com/Styrit/Music/releases)
+2. Run the application
+3. You should see a window with startup information and a system tray icon at the bottom right.
 
 ![Window](images/window.png)
 
 ![Tray Icon](images/tray.png)
 
-5. Click on `Open` to open the Application in the Browser.
+4. Click on `Open` to open the Application in the Browser.
